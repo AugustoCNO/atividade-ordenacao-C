@@ -1,6 +1,6 @@
-Guilherme Augusto Silva Resende - 2311998
-André Paulo Moreira Feitosa - 2410315
-Augusto Cesar Nunes Oliveira Matrícula 2320132
+Guilherme Augusto Silva Resende - 2311998 /
+André Paulo Moreira Feitosa - 2410315 /
+Augusto Cesar Nunes Oliveira Matrícula 2320132 /
 Kaio Castro Zambon - 2310747
 
 Melhor desempenho:
